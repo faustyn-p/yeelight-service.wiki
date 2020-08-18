@@ -28,7 +28,7 @@
              <td><b>Methods</b></td>
         </tr>
         <tr align="center">
-             <td></td>
+             <td width="200"><img src="/faustyn-p/yeelight-service/raw/master/assets/contributing.svg" width="100px"></td>
              <td><b>Contributing</b></td>
         </tr>
     </tbody>
