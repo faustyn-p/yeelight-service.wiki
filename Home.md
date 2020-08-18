@@ -9,17 +9,38 @@
     <tbody>
         <tr align="center" >
              <td width="200"><img src="/faustyn-p/yeelight-service/raw/master/assets/rocket.svg" width="100px"></td>
-             <td width="200"><img src="/faustyn-p/yeelight-service/raw/master/assets/usage.svg" width="100px"></td>
-             <td width="200"><img src="/faustyn-p/yeelight-service/raw/master/assets/types.svg" width="100px"></td>
-             <td width="200"><img src="/faustyn-p/yeelight-service/raw/master/assets/performance.svg" width="100px"></td>
-             <td width="200"><img src="/faustyn-p/yeelight-service/raw/master/assets/methods.svg" width="100px"></td>
+             <td><b>Getting started</b></td>
         </tr>
         <tr align="center">
-             <td><b>Getting started</b></td>
+             <td width="200"><img src="/faustyn-p/yeelight-service/raw/master/assets/usage.svg" width="100px"></td>
              <td><b>Usage and examples</b></td>
+        </tr>
+        <tr align="center">
+             <td width="200"><img src="/faustyn-p/yeelight-service/raw/master/assets/types.svg" width="100px"></td>
              <td><b>Types</b></td>
+        </tr>
+        <tr align="center">
+             <td width="200"><img src="/faustyn-p/yeelight-service/raw/master/assets/performance.svg" width="100px"></td>
              <td><b>Performance</b></td>
+        </tr>
+        <tr align="center">
+             <td width="200"><img src="/faustyn-p/yeelight-service/raw/master/assets/methods.svg" width="100px"></td>
              <td><b>Methods</b></td>
+        </tr>
+        <tr align="center">
+             <td></td>
+             <td><b>Contributing</b></td>
         </tr>
     </tbody>
 </table>
+
+<hr>
+
+<h3>Credits</h3>
+<p><a href="https://github.com/Chroscielski">Dawid Chróścielski</a> - Code Review, suggestions about performance issues and code structure.</p>
+
+<hr>
+
+<h3>License</h3>
+<p>This package is distributed under the MIT License.</p>
+
