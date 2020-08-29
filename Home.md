@@ -9,7 +9,7 @@
     <tbody>
         <tr align="center" >
              <td width="200"><img src="/faustyn-p/yeelight-service/raw/master/assets/rocket.svg" width="100px"></td>
-             <td><b>Getting started</b></td>
+             <td><a href="/faustyn-p/yeelight-service/wiki/Getting-started"><b>Getting started</b></a></td>
         </tr>
         <tr align="center">
              <td width="200"><img src="/faustyn-p/yeelight-service/raw/master/assets/usage.svg" width="100px"></td>
