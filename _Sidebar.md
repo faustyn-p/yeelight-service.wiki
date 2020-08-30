@@ -1,9 +1,9 @@
 * [Home](/faustyn-p/yeelight-service/wiki)
-  * Getting started
-  * Usage and examples
+  * [Getting started](/faustyn-p/yeelight-service/wiki/Getting-started)
+  * [Usage and examples](/faustyn-p/yeelight-service/wiki/Usage-and-examples)
   * Types
   * Performance
   * Methods
   * Contributing
-* [Credits](https://github.com/faustyn-p/yeelight-service/wiki#credits)
-* [License](https://github.com/faustyn-p/yeelight-service/wiki#license)
+* [Credits](/faustyn-p/yeelight-service/wiki#credits)
+* [License](/faustyn-p/yeelight-service/wiki#license)
