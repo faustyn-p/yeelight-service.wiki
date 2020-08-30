@@ -25,7 +25,7 @@
         </tr>
         <tr align="center">
              <td width="200"><img src="/faustyn-p/yeelight-service/raw/master/assets/methods.svg" width="100px"></td>
-             <td><b>Methods</b></td>
+             <td><a href="/faustyn-p/yeelight-service/wiki/Methods"><b>Methods</b></a></td>
         </tr>
         <tr align="center">
              <td width="200"><img src="/faustyn-p/yeelight-service/raw/master/assets/contributing.svg" width="100px"></td>
