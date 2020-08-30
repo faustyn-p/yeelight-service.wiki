@@ -21,7 +21,7 @@
         </tr>
         <tr align="center">
              <td width="200"><img src="/faustyn-p/yeelight-service/raw/master/assets/performance.svg" width="100px"></td>
-             <td><b>Performance</b></td>
+             <td><a href="/faustyn-p/yeelight-service/wiki/Performance"><b>Performance</b></a></td>
         </tr>
         <tr align="center">
              <td width="200"><img src="/faustyn-p/yeelight-service/raw/master/assets/methods.svg" width="100px"></td>
