@@ -6,4 +6,4 @@
   * Methods
   * Contributing
 * [Credits](https://github.com/faustyn-p/yeelight-service/wiki#credits)
-* [https://github.com/faustyn-p/yeelight-service/wiki#license](License)
+* [License](https://github.com/faustyn-p/yeelight-service/wiki#license)
