@@ -8,7 +8,7 @@
     * [Subscribing to device property](/faustyn-p/yeelight-service/wiki/Usage-and-examples#subscribing-to-device-property)
     * [Changing property of device](/faustyn-p/yeelight-service/wiki/Usage-and-examples#changing-property-of-device)
   * [Types](/faustyn-p/yeelight-service/wiki/Types)
-  * Performance
+  * [Performance](/faustyn-p/yeelight-service/wiki/Performance)
   * Methods
   * Contributing
 * [Credits](/faustyn-p/yeelight-service/wiki#credits)
