@@ -29,7 +29,7 @@
         </tr>
         <tr align="center">
              <td width="200"><img src="/faustyn-p/yeelight-service/raw/master/assets/contributing.svg" width="100px"></td>
-             <td><b>Contributing</b></td>
+             <td><a href="/faustyn-p/yeelight-service/wiki/Contributing"><b>Contributing</b></a></td>
         </tr>
     </tbody>
 </table>
