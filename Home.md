@@ -13,7 +13,7 @@
         </tr>
         <tr align="center">
              <td width="200"><img src="/faustyn-p/yeelight-service/raw/master/assets/usage.svg" width="100px"></td>
-             <td><b>Usage and examples</b></td>
+             <td><a href="/faustyn-p/yeelight-service/wiki/Usage-and-examples"><b>Usage and examples</b></a></td>
         </tr>
         <tr align="center">
              <td width="200"><img src="/faustyn-p/yeelight-service/raw/master/assets/types.svg" width="100px"></td>
