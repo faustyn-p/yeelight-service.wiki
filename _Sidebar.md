@@ -7,7 +7,7 @@
     * [Get device by model](/faustyn-p/yeelight-service/wiki/Usage-and-examples#get-device-by-model)
     * [Subscribing to device property](/faustyn-p/yeelight-service/wiki/Usage-and-examples#subscribing-to-device-property)
     * [Changing property of device](/faustyn-p/yeelight-service/wiki/Usage-and-examples#changing-property-of-device)
-  * Types
+  * [Types](/faustyn-p/yeelight-service/wiki/Types)
   * Performance
   * Methods
   * Contributing
