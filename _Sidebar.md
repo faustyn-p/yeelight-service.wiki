@@ -10,6 +10,6 @@
   * [Types](/faustyn-p/yeelight-service/wiki/Types)
   * [Performance](/faustyn-p/yeelight-service/wiki/Performance)
   * Methods
-  * Contributing
+  * [Contributing](/faustyn-p/yeelight-service/wiki/Contributing)
 * [Credits](/faustyn-p/yeelight-service/wiki#credits)
 * [License](/faustyn-p/yeelight-service/wiki#license)
