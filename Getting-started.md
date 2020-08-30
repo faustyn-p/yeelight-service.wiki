@@ -1,4 +1,3 @@
-## Getting Started
 Install package
 ```sh
 npm install yeelight-service
