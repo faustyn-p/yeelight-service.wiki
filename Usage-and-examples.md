@@ -1,5 +1,3 @@
-## Usage and examples
-
 ### Import YeelightService
 ```typescript
 import { YeelightService } from 'yeelight-service';
