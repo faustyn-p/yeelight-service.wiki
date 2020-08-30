@@ -142,7 +142,7 @@ device.adjustColor(difference, effect, duration);
 
 
 ### sendCommand
-If you need to use method from Yeelight API, that is not included in the package, you can use `sendCommand` method. Method returns Promise with status code and error (if occured).
+If you need to use method from [Yeelight API](https://www.yeelight.com/download/Yeelight_Inter-Operation_Spec.pdf), that is not included in the package, you can use `sendCommand` method. Method returns Promise with status code and error (if occured).
 Only parameter is `command`, which is object that contain operation ID, called method and method params.
 
 ```typescript
