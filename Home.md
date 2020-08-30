@@ -17,7 +17,7 @@
         </tr>
         <tr align="center">
              <td width="200"><img src="/faustyn-p/yeelight-service/raw/master/assets/types.svg" width="100px"></td>
-             <td><b>Types</b></td>
+             <td><a href="/faustyn-p/yeelight-service/wiki/Types"><b>Types</b></a></td>
         </tr>
         <tr align="center">
              <td width="200"><img src="/faustyn-p/yeelight-service/raw/master/assets/performance.svg" width="100px"></td>
